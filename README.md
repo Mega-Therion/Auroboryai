@@ -1,3 +1,10 @@
+<!-- implementation-plate: BLK-4312 -->
+> **Implementation Plate — Res Nova Paper Corpus (`Mega-Therion/Auroboryai`)**
+> - **Implements:** LaTeX & Typst sources, build script (`build.sh`), manifest (`.typst-content-manifest.json`), and compiled PDFs for the Res Nova flagship synthesis, Euclid DR1 predictions, and successors A–M (`papers/`).
+> - **Belongs to:** Res Nova research program (`TRACK_I`, R.W. Yett).
+> - **Wiring Seam:** Papers live under `papers/<id>/` and are built via `./build.sh`; repository integrity verified by `python3 scripts/verify_corpus.py`. Paper prose, claims, and PDFs are owner-authored and never modified by hygiene passes.
+> - **Status:** Active publication corpus (self-hosted hygiene CI wired; zero deposit/submission actions without R.W. Yett's explicit word).
+> - **Hero:** Intentionally omitted — academic LaTeX/Typst paper corpus (per BLK-4312).
 > **Track:** `TRACK_I` | **Author:** Ryan W. Yett (`Mega-Therion`) | **ORCID:** `0009-0001-1303-7190`
 > **Epistemic Fencing:** `[P]` Proved · `[D]` Derived · `[E]` Empirical · `[O]` Open · `[X]` Falsified
 
